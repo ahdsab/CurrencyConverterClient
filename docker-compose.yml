@@ -1,0 +1,15 @@
+services:
+  backend: 
+    image: ahdsab/currency_converter_backend:1.0.0
+    container_name: CCB
+    restart: always
+    ports: 
+      - 8080:8080
+  
+  frontend:
+    image: ahdsab/currency_converter_frontend:1.0.0
+    container_name: CCF
+    restart: always
+    ports: 
+      - 3000:5173
+
