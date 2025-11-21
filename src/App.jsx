@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
+
 const currencies = [
   {value:'USD', label:'USD'},
   {value:'EUR', label:'EUR'},
@@ -32,7 +33,8 @@ function App() {
     console.log(srcCurrency)
     console.log(targetCurrency)
 
-    const response = await fetch("http://127.0.0.1:8080/convert", 
+    const API_URL = import.meta.env.VITE_BASE_API_URL
+    const response = await fetch(`${API_URL}/convert`, 
       {
         method: "POST",
         headers: {"Content-Type": "application/json"},
